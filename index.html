@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Snake Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="game-box">
+    <h1>Snake Game</h1>
+
+    <div class="info">
+      <span>Score: <b id="score">0</b></span>
+      <span>High Score: <b id="highscore">0</b></span>
+    </div>
+
+    <div class="levels">
+      <button class="level active" data-level="easy">Asan</button>
+      <button class="level" data-level="medium">Medium</button>
+      <button class="level" data-level="hard">Mushkil</button>
+    </div>
+
+    <div class="canvas-wrap">
+      <canvas id="board" width="400" height="400"></canvas>
+      <div id="overlay">
+        <h2 id="overlay-title">Snake Game</h2>
+        <p id="overlay-text">Level chunein aur Start dabayein</p>
+        <button id="start">Start</button>
+      </div>
+    </div>
+
+    <div class="controls">
+      <button class="ctrl up" data-dir="up">▲</button>
+      <button class="ctrl left" data-dir="left">◀</button>
+      <button class="ctrl down" data-dir="down">▼</button>
+      <button class="ctrl right" data-dir="right">▶</button>
+    </div>
+
+    <p class="hint">Arrow keys ya W A S D se chalayein. Space = Pause</p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

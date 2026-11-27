@@ -1,0 +1,154 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #0f172a;
+  color: white;
+}
+
+.game-box {
+  width: 95%;
+  max-width: 440px;
+  padding: 20px;
+  text-align: center;
+  background: #1e293b;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+h1 {
+  color: #4ade80;
+  margin-bottom: 10px;
+}
+
+.info {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+  font-size: 16px;
+}
+
+.levels {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.level {
+  flex: 1;
+  padding: 8px;
+  border: 2px solid #334155;
+  border-radius: 8px;
+  background: #0f172a;
+  color: #cbd5e1;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.level.active {
+  background: #4ade80;
+  color: #0f172a;
+  border-color: #4ade80;
+  font-weight: bold;
+}
+
+.canvas-wrap {
+  position: relative;
+  width: 100%;
+}
+
+canvas {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 10px;
+  border: 3px solid #334155;
+  background: #0f172a;
+  touch-action: none;
+}
+
+#overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  background: rgba(15, 23, 42, 0.88);
+  border-radius: 10px;
+}
+
+#overlay.hidden {
+  display: none;
+}
+
+#overlay-title {
+  color: #4ade80;
+  font-size: 26px;
+}
+
+#overlay-text {
+  color: #cbd5e1;
+  padding: 0 15px;
+}
+
+#start {
+  padding: 12px 35px;
+  border: none;
+  border-radius: 8px;
+  background: #4ade80;
+  color: #0f172a;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+#start:hover {
+  background: #22c55e;
+}
+
+.controls {
+  display: grid;
+  grid-template-columns: repeat(3, 60px);
+  grid-template-areas:
+    ". up ."
+    "left down right";
+  gap: 6px;
+  justify-content: center;
+  margin-top: 12px;
+}
+
+.ctrl {
+  height: 50px;
+  border: none;
+  border-radius: 10px;
+  background: #334155;
+  color: white;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.ctrl:active {
+  background: #4ade80;
+  color: #0f172a;
+}
+
+.up { grid-area: up; }
+.left { grid-area: left; }
+.down { grid-area: down; }
+.right { grid-area: right; }
+
+.hint {
+  margin-top: 10px;
+  font-size: 13px;
+  color: #94a3b8;
+}
